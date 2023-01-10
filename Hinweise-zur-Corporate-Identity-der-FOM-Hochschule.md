@@ -48,24 +48,24 @@ _Beispiele_:
 * Abend-Studium, Tages-Studium, Block-Studium
 
 
-### Begrifflichkeiten FOM Digital
+## Begrifflichkeiten FOM Digital
 * Digitales Live-Studium oder FOM Digital-Studium
 * digitale Lernplattform und Mediathek
 * Live-Übertragungen der Vorlesungen und Seminare (nicht Live-Stream)
 * Vorlesungen im Digitalen Live-Studium heißen auch „Live-Veranstaltungen“ oder „Live-Vorlesungen“
 * Wir sprechen beim FOM Hauptstudio in Essen auch vom „virtual classroom“
 
-### Geschlechtergerechte Sprache
+## Geschlechtergerechte Sprache
 **Frauen und Männer werden in Texten als eigenständige, gleichberechtigte und gleichwertige Personen sichtbar gemacht. Frauen werden immer mit femininen, Männer mit maskulinen Personenbezeichnungen benannt. Bei gemischten Gruppen kommen Doppelformen oder neutrale Bezeichnungen zur Anwendung.**
 
-### Zeitangaben
+## Zeitangaben
 * 3.&nbsp;Januar 2021
 * 01.01.2021
 * 07.30 Uhr, 19.30 Uhr (immer xx.xx Uhr)
 * Mo.-Fr.
 * 08.00-19.00 Uhr
 
-### Sonstige Vorgaben
+## Sonstige Vorgaben
 * Spationierung von Telefonnummern:
   * Zentrale Studienberatung: 0800 1 95 95 95
   * Durchwahl: 0201 81004-542
