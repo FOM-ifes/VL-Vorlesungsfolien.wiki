@@ -7,6 +7,8 @@ Hier gibt es
 
 zur **Erstellung** und **Personalisierung** der Vorlesungsunterlagen.
 
-Ausserden gibt es _Antworten_ auf oft gestellte Fragen und _Hilfestellungen_ zu möglichen Problemen.
+Ausserden gibt es 
+* _Antworten_ auf oft gestellte Fragen & 
+* _Hilfestellungen_ zu möglichen Problemen.
 
 > Bei weiteren Fragen, Hinweisen, Problemen bitte über die Issues melden!
