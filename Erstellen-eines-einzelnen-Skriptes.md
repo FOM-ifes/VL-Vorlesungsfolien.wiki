@@ -107,7 +107,7 @@ Die Abkürzungen sind entweder bekannt oder in der Haupt-Rmd-Datei in Zeile 16 a
 18  )
 ```
 
-### **Wichtig** 
+## **Wichtig** 
 *Es kann immer nur **EINE** Skriptfassung erstellt werden! (Entweder das "DozentenSkript" **oder** das "StudierendenSkript" **oder** das "LösungsSkript")* 
 
 *Für die Erstellung mehrerer Skriptfassungen auf einmal siehe Abschnitt "Eine Vorlesung - drei Skripte".*
