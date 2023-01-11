@@ -1,14 +1,15 @@
 # Willkommen im VL-Vorlesungsfolien Wiki!
 
-#### Hier finden sich
+**Hier finden sich**
 
 * _Beschreibungen_, 
 * _Infos_, 
 * _Tipps_ 
 
-zur **Erstellung** und **Personalisierung** der Vorlesungsunterlagen.
+zur **_Erstellung_** und **_Personalisierung_** der Vorlesungsunterlagen.
 
-#### Ausserdem 
+**Ausserdem** 
+
 * _Antworten_ auf oft gestellte Fragen & 
 * _Hilfestellungen_ zu möglichen Problemen.
 
