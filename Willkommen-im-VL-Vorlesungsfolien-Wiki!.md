@@ -1,5 +1,3 @@
-# Willkommen im VL-Vorlesungsfolien Wiki!
-
 **Hier finden sich**
 
 * _Beschreibungen_, 
