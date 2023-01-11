@@ -1,4 +1,4 @@
-### Hier das Vorgehen anhand des Beispiels "Wissenschaftliche Methodik - Quantitative Datenanalyse":
+### Das Vorgehen anhand des Beispiels "Wissenschaftliche Methodik - Quantitative Datenanalyse":
 
 # Ausgangssituation
 ... Schnell noch eine Änderung hier, ein paar Zeilen dort ... und dann ... Wie erstelle ich *schnell* ein PDF-Dokument aus den R Markdown Dateien?
@@ -29,7 +29,7 @@ In Zeile 47 kann nun noch spezifiziert werden, ob das "DozentenSkript", "Studier
 ``` 
 
 
-## Eine eigene Vorstellung einbauen
+# Eine eigene Vorstellung einbauen
 
 Wenn der Parameter `privateVorstellung` auf `TRUE` gesetzt wurde, werden die Informationen aus den Dateien `Inhalte/private/private.R` sowie  `Inhalte/private/private-Vorstellung.Rmd` eingelesen und deren Inhalt verwendet. Diese müssen entsprechend mit den eigenen Daten zuvor angepasst werden.
 
@@ -73,7 +73,7 @@ Anschließend in der Datei `private-Vorstellung.Rmd` die Zeilen 20 bis 34 nach e
 34  - General Abstract Nonsense 2
 ```
 
-## Einen Vorlesungsplan einbauen
+# Einen Vorlesungsplan einbauen
 
 Durch ändern von `showVorlesungsplan` auf `TRUE` wird die Datei `Vorlesungsterime/WMQD-default.Rmd` mit den dort eingetragenen Daten und Themen in die Folien integriert. Diese Datei muss dann ebenfalls vor Verwendung mit den eigenen Daten - **_Wochentage_**, **_Datum_** und **_Inhalt_** der jeweiligen Veranstaltungen - angepasst werden: 
 
