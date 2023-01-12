@@ -7,19 +7,23 @@ Um eine aktuelle Fassung des Skriptes "Wissenschaftliche Methodik - Quantitative
 
 > `WissMethoden-QuantitativeDatenanalyse.Rmd`
 
-# Wo kann ich was, wie ändern?
+# Wo muss / kann ich etwas anpassen?
 
-In den Optionen im Rmd-Dokument, in Zeile 33 und 34 können die Parameter für das Einbinden einer privaten Vorstellung ( `privateVorstellung` ) und / oder eines Vorlesungsplans ( `showVorlesungsplan` ) gesetzt werden. Sollen personalisierte Fassungen der Folien erstellt werden, hier bitte den entsprechenden Parameter auf `TRUE` setzen:
+### Kontrollieren Sie die Prüfungsleistungen!
+Diese sind in der Datei `Inhalte/xxx-Organisatorisches.Rmd`, wobei `xxx` für die jeweilige Vorlesung (*WMQD, WM, QMEval, DES, QFM*) steht.
 
-```
-33  privateVorstellung <- TRUE  # Zeige die Private Vorstellung
-34  showVorlesungsplan <- TRUE  # Zeige die Vorlesungstermine -> In der Datei WMQD-default.Rmd
-```
-
+### Einstellungen in der Rmd-Datei
 Zur Personalisierung der Folien mit dem eigenen **_Namen_**, **_Semester_** sowie **_Studienort_** auf der Titelseite und in den Fußzeilen, können diese in Zeile 44 entsprechend eingetragen werden:
 
 ```
 44  createPrivateYaml("Dozent*in", "SoSe 2023", "FOM") 
+```
+
+In den Optionen im Rmd-Dokument, in Zeile 33 und 34 können die Parameter für das Einbinden einer privaten Vorstellung ( `privateVorstellung` ) und / oder eines Vorlesungsplans ( `showVorlesungsplan` ) gesetzt werden. Sollen personalisierte Fassungen der Folien erstellt werden, hier bitte den entsprechenden Parameter auf `TRUE` setzen und die Dateien `private.R` und / oder `xxx-default.Rmd` wie unten beschrieben anpassen:
+
+```
+33  privateVorstellung <- TRUE  # Zeige die Private Vorstellung
+34  showVorlesungsplan <- TRUE  # Zeige die Vorlesungstermine -> In der Datei WMQD-default.Rmd
 ```
 
 In Zeile 47 kann nun noch spezifiziert werden, ob das "DozentenSkript", "StudierendenSkript" oder "LösungsSkript" erzeugt werden soll. Voreingestellt ist die Dozierendenversion:
@@ -29,7 +33,7 @@ In Zeile 47 kann nun noch spezifiziert werden, ob das "DozentenSkript", "Studier
 ``` 
 
 
-# Eine eigene Vorstellung einbauen
+### Eine eigene Vorstellung einbauen
 
 Wenn der Parameter `privateVorstellung` auf `TRUE` gesetzt wurde, werden die Informationen aus den Dateien `Inhalte/private/private.R` sowie  `Inhalte/private/private-Vorstellung.Rmd` eingelesen und deren Inhalt verwendet. Diese müssen entsprechend mit den eigenen Daten zuvor angepasst werden.
 
@@ -73,7 +77,7 @@ Anschließend in der Datei `private-Vorstellung.Rmd` die Zeilen 20 bis 34 nach e
 34  - General Abstract Nonsense 2
 ```
 
-# Einen Vorlesungsplan einbauen
+### Einen Vorlesungsplan einbauen
 
 Durch ändern von `showVorlesungsplan` auf `TRUE` wird die Datei `Vorlesungsterime/WMQD-default.Rmd` mit den dort eingetragenen Daten und Themen in die Folien integriert. Diese Datei muss dann ebenfalls vor Verwendung mit den eigenen Daten - **_Wochentage_**, **_Datum_** und **_Inhalt_** der jeweiligen Veranstaltungen - angepasst werden: 
 
