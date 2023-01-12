@@ -16,6 +16,8 @@ Diese rufen die Datei `makerender.R` mit den angegebenen Parametern auf und füh
 ## Verwendung der makerender.R Datei
 Wenn die `makerender.R` Datei verwendet wird, sind in Zeile 21-67 ggf. ein paar Einstellungen vorzunehmen: 
 
+**Zu allererst:** sollten die **Prüfungsleistungen** nochmals **kontrolliert** und ggf. angepasst werden! Diese finden sich in der Datei `Inhalte/xxx-Organisatorisches.Rmd` - Zeilen 43-56, wobei `xxx` für die jeweilige Vorlesung (*WMQD, WM, QMEval, DES, QFM*) steht.
+
 * Für das Einbinden einer privaten Vorstellung den Parameter `ShowPrivate` in Zeile 27 auf `TRUE` setzen. - _Dann muss zudem die Datei_ `Inhalte/private/private.R` _sowie_ `Inhalte/private/private-Vorstellung.Rmd` _angepasst werden. (Siehe den Wiki-Eintrag **Erstellen einer privaten Vorstellung**)_.
 * Für das Einbinden eines Vorlesungszeitplans den Parameter `showVorlesungsplan` in Zeile 34 auf `TRUE` setzen. - _Dann muss zudem die Datei_ `Vorlesungstermine/xxx-default.Rmd` _angepasst werden. (Siehe den Wiki-Eintrag **Erstellen eines Vorlesungszeitplans**)_.
 * Zur Angabe des aktuellen Semesters den Parameter `Semester` in Zeile 41 anpassen.
@@ -123,6 +125,11 @@ Options:
 
 ### .bat-Datei ausführen
 Wenn Sie nun z.B. die drei Skriptversionen für WMQD für das Sommersemester 2023 und den Studienort Essen erstellen wollen, können Sie dies über folgenden Befehl in der Kommandozeile anfordern:
+
+**Prüfungsleistungen korrekt?** 
+
+Überprüfen Sie die Prüfungsleistungen in der Datei `Inhalte/xxx-Organisatorisches.Rmd` - Zeilen 43-56 - auf Korrektheit / Aktualität, wobei `xxx` für die jeweilige Vorlesung (*WMQD, WM, QMEval, DES, QFM*) steht.
+
 
 **_Soll noch personalisiert werden?_**
 
