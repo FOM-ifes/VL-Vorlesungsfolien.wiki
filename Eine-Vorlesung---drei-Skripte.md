@@ -16,8 +16,8 @@ Diese rufen die Datei `makerender.R` mit den angegebenen Parametern auf und füh
 ## Verwendung der makerender.R Datei
 Wenn die `makerender.R` Datei verwendet wird, sind in Zeile 21-67 ggf. ein paar Einstellungen vorzunehmen: 
 
-* Für das Einbinden einer privaten Vorstellung den Parameter `ShowPrivate` in Zeile 27 auf `TRUE` setzen. - _Dann muss zudem die Datei_ `Inhalte/private/private.R` _sowie_ `Inhalte/private/private-Vorstellung.Rmd` _angepasst werden._
-* Für das Einbinden eines Vorlesungszeitplans den Parameter `showVorlesungsplan` in Zeile 34 auf `TRUE` setzen. - _Dann muss zudem die Datei_ `Vorlesungstermine/xxx-default.Rmd` _angepasst werden._
+* Für das Einbinden einer privaten Vorstellung den Parameter `ShowPrivate` in Zeile 27 auf `TRUE` setzen. - _Dann muss zudem die Datei_ `Inhalte/private/private.R` _sowie_ `Inhalte/private/private-Vorstellung.Rmd` _angepasst werden. (Siehe den Wiki-Eintrag **Erstellen einer privaten Vorstellung**)_.
+* Für das Einbinden eines Vorlesungszeitplans den Parameter `showVorlesungsplan` in Zeile 34 auf `TRUE` setzen. - _Dann muss zudem die Datei_ `Vorlesungstermine/xxx-default.Rmd` _angepasst werden. (Siehe den Wiki-Eintrag **Erstellen eines Vorlesungszeitplans**)_.
 * Zur Angabe des aktuellen Semesters den Parameter `Semester` in Zeile 41 anpassen.
 * Um den eigenen Namen anzugeben den Parameter `Dozent` in Zeile 45 anpassen.
 * Die Angabe des Studienortes erfolgt über den Parameter `Studienort` in Zeile 49.
@@ -74,7 +74,7 @@ Wenn die `makerender.R` Datei verwendet wird, sind in Zeile 21-67 ggf. ein paar 
 ```
 
 ### makerender.R Datei ausführen
-Sind alle Parameter korrekt gesetzt und ggf. die Dateien zur Personalisierung angepasst, werden die Folien über den `source`-Button oder den Befehl `source("makerender.R") erzeugt.
+Sind alle Parameter korrekt gesetzt und ggf. die Dateien zur Personalisierung angepasst, werden die Folien über den `source`-Button oder den Befehl `source("makerender.R")` erzeugt.
 
 ## Verwendung der .bat oder .sh Datei
 Beim erstmaligen Verwenden der .bat-Datei oder ggf. nach einem Update von R:
@@ -126,11 +126,11 @@ Wenn Sie nun z.B. die drei Skriptversionen für WMQD für das Sommersemester 202
 
 **_Soll noch personalisiert werden?_**
 
-Dann zunächst noch in der `makerender.R` Datei Zeile 27 `ShowPrivate` auf `TRUE` setzen und die Dateien `Inhalte/private/private.R` und `Inhalte/private/private-Vorstellung.Rmd` anpassen.
+Dann zunächst noch in der `makerender.R` Datei Zeile 27 `ShowPrivate` auf `TRUE` setzen und die Dateien `Inhalte/private/private.R` und `Inhalte/private/private-Vorstellung.Rmd` anpassen. (_Siehe den Wiki-Eintrag **Erstellen einer privaten Vorstellung**_)
 
 **_Soll noch ein Vorlesungszeitplan eingebaut werden?_**
 
-Dann noch in der `makerender.R` Datei in Zeile 34 `showVorlesungsplan` auf `TRUE` setzen und die Datei`Vorlesungstermine/xxx-default.Rmd` anpassen.
+Dann noch in der `makerender.R` Datei in Zeile 34 `showVorlesungsplan` auf `TRUE` setzen und die Datei`Vorlesungstermine/xxx-default.Rmd` anpassen. (_Siehe den Wiki-Eintrag **Erstellen eines Vorlesungszeitplans**_)
 
 **Dann:**
 ```
