@@ -1,11 +1,10 @@
-## Vorbereitung zur Folienerstellung
+# Vorbereitung zur Folienerstellung
 Wenn das VL-Vorlesungsfolien Repo als ZIP-Ordner vorliegt, muss dieser zunächst in einem lokalen Ordner entpackt werden.
 
 In RStudio dann das _Working Directory_ auf diesen Ordner einstellen.
 
 Anschließend können die Dateien verwendet und die Unterlagen erstellt werden wie in den Abschnitten **Eine Vorlesung, drei Skripte** oder **Erstellen eines einzelnen Skriptes** beschrieben.
 
-***
 
 ## Bekannte Probleme und deren Lösung
 
