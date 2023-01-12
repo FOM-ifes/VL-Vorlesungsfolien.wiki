@@ -38,4 +38,8 @@ Diese Informationen werden über die Datei `Inhalte/private/private-Vorstellung.
 34  - General Abstract Nonsense 2c
 ```
 
-Die Änderungen speichern und mit der Erstellung der Unterlagen, wie unter **Erstellen eines einzelnen Skriptes** bzw. **Eine Vorlesung, drei Skripte** beschrieben, fortfahren.
+Die Änderungen speichern und mit der Erstellung der Unterlagen fortfahren, wie unter 
+* **Erstellen eines einzelnen Skriptes** bzw. 
+* **Eine Vorlesung, drei Skripte** 
+
+beschrieben.
