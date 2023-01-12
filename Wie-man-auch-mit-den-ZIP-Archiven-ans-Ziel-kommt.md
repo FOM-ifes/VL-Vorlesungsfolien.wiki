@@ -5,7 +5,7 @@ In RStudio dann das _Working Directory_ auf diesen Ordner einstellen.
 
 Anschließend können die Dateien verwendet und die Unterlagen erstellt werden wie in den Abschnitten **Eine Vorlesung, drei Skripte** oder **Erstellen eines einzelnen Skriptes** beschrieben.
 
-
+***
 ## Bekannte Probleme und deren Lösung
 
 ### Rechte Probleme mit *nix und macOS
