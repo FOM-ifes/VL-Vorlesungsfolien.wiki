@@ -133,11 +133,13 @@ Wenn Sie nun z.B. die drei Skriptversionen für WMQD für das Sommersemester 202
 
 **_Soll noch personalisiert werden?_**
 
-Dann zunächst noch in der `makerender.R` Datei Zeile 27 `ShowPrivate` auf `TRUE` setzen und die Dateien `Inhalte/private/private.R` und `Inhalte/private/private-Vorstellung.Rmd` anpassen. (_Siehe den Wiki-Eintrag **Erstellen einer privaten Vorstellung**_)
+Dann zunächst noch in der `makerender.R` Datei Zeile 27 `ShowPrivate` auf `TRUE` setzen und die Dateien `Inhalte/private/private.R` und `Inhalte/private/private-Vorstellung.Rmd` anpassen. 
+<br> _Siehe auch Wiki-Eintrag: **Erstellen einer privaten Vorstellung**_
 
 **_Soll noch ein Vorlesungszeitplan eingebaut werden?_**
 
-Dann noch in der `makerender.R` Datei in Zeile 34 `showVorlesungsplan` auf `TRUE` setzen und die Datei`Vorlesungstermine/xxx-default.Rmd` anpassen. (_Siehe den Wiki-Eintrag **Erstellen eines Vorlesungszeitplans**_)
+Dann noch in der `makerender.R` Datei in Zeile 34 `showVorlesungsplan` auf `TRUE` setzen und die Datei`Vorlesungstermine/xxx-default.Rmd` anpassen. 
+<br> _Siehe auch Wiki-Eintrag: **Erstellen eines Vorlesungszeitplans**_
 
 **Dann:**
 ```
