@@ -316,7 +316,7 @@ Dabei ist *.normalsize* der Standardwert.
 
 ### Zur Technik
 
-Die Bereiche werden in (sogenannte) *native DIV* - Blöcke gepackt. Hierzu müssen (mindestens 3) Doppelpunkte gefolgt von einem ` {.WERT}` als Blockanfang und einer genauso langen Doppelpunktkette am Ende gesetzt werden. Es dürfen zwar DIV Blöcke geschachtelt werden, dann müssen sich die Längen der Doppelpunkteketten aber immer unterscheiden und der innere Block vor dem äußeren geschlossen werden.
+Die Bereiche werden in (sogenannte) *native DIV* - Blöcke gepackt. Hierzu müssen (mindestens 3) Doppelpunkte gefolgt von einem `{.WERT}` als Blockanfang und einer genauso langen Doppelpunktkette am Ende gesetzt werden. Es dürfen zwar DIV Blöcke geschachtelt werden, dann müssen sich die Längen der Doppelpunkteketten aber immer unterscheiden und der innere Block vor dem äußeren geschlossen werden.
 
 **Beispiel:**
 
