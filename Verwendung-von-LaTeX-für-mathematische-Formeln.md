@@ -2,7 +2,7 @@ Ein großer Vorteil von R Markdown ist es, dass mensch mathematische Formeln mit
 
 Aber nicht jede Art und Weise ist wirklich gut. `Pandoc`, unser R Markdown Übersetzer, kann mit einigen _(La-)TeX_ Schnipseln besser umgehen, als mit anderen. Daher hier eine Sammlung einiger Tipps und *good practice*, sowie *bad practice* Beispielen:
 
-### Bitte mathematische Formeln mit "\$" bzw "\$\$" und nicht mit "\\(" oder "\\["!
+**Bitte mathematische Formeln mit "\$" bzw "\$\$" und nicht mit "\\(" oder "\\["!**
 
 Es gibt einen Unterschied zwischen **gutem** *LaTeX* und **gutem** *R Markdown*. 
 In _LaTeX_ ist man in den letzten Jahren den Weg gegangen und hat die klassischen mathematischen Umgebungen von
