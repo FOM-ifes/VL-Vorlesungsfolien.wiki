@@ -242,19 +242,19 @@ Zum Einsatz der Tags:
 
 ### Wie man die Tags auswählt
 
-Um einen Tag zu aktivieren muss er gesetzt werden. Dies geschieht am besten in der zugehörigen Haupt-R Markdown Datei. Zum Beispiel "WissenschaftlicheMethodik.Rmd" hat zu Beginn folgende Zeilen:
+Um einen Tag zu aktivieren muss er gesetzt werden. Dies geschieht am besten in der zugehörigen Haupt-R Markdown Datei. Zum Beispiel "WissMethoden-QuantitativeDatenanalyse.Rmd" hat zu Beginn folgende Zeilen:
 
 ```
 ---
-title: "Wissenschaftliche Methodik"
+title: "Wissenschaftliche Methoden -- Quantitative Datenanalyse"
 tag:
-    - master
-    - MasterNeu
+    - bachelor
     - shiny
+    - wmqd
 ---
 ```
 
-Damit werden alle `master`, `MasterNeu` und `shiny` tags aktiviert. 
+Damit werden alle `bachelor`, `shiny` und `wmqd` tags aktiviert. 
 
 
 ## Keine Frame-Nummerierung für den aktuellen Frame
