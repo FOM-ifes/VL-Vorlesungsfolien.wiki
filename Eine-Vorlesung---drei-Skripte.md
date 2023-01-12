@@ -11,7 +11,7 @@ Die Vorlesungsskripte gibt es in den Versionen
 
 Der einfachste Weg alle drei Skriptfassungen auf einmal zu erstellen ist über die `makerender.bat` oder `makerender.sh` Datei. 
 
-Diese rufen die Datei `makerender.R` mit den angegebenen Parametern auf und führen diese aus. Alternativ kann diese Datei auch direkt verwendet werden, indem die Parameter darin angepasst werden und die Datei über den `source`-Button oder den Befehl `source("makerender.R") ausgeführt wird.
+Diese rufen die Datei `makerender.R` mit den angegebenen Parametern auf und führen diese aus. Alternativ kann diese Datei auch direkt verwendet werden, indem die Parameter darin angepasst werden und die Datei über den `source`-Button oder den Befehl `source("makerender.R")` ausgeführt wird.
 
 ## Verwendung der makerender.R Datei
 Wenn die `makerender.R` Datei verwendet wird, sind in Zeile 21-67 ggf. ein paar Einstellungen vorzunehmen: 
