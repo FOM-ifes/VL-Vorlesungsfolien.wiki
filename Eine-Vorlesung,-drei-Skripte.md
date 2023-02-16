@@ -23,7 +23,7 @@ Wenn die `makerender.R` Datei verwendet wird, sind in Zeile 21-67 ggf. ein paar 
 * Zur Angabe des aktuellen Semesters den Parameter `Semester` in Zeile 41 anpassen.
 * Um den eigenen Namen anzugeben den Parameter `Dozent` in Zeile 45 anpassen.
 * Die Angabe des Studienortes erfolgt über den Parameter `Studienort` in Zeile 49.
-* Welche Vorlesungsunterlagen erstellt werden sollen, wird über den Parameter `defaultFilename` in Zeile 66 über Angabe des Rmd-Dateinamens angegeben.
+* Welche Vorlesungsunterlagen erstellt werden sollen, wird über den Parameter `defaultFilename` in Zeile 66 über Angabe des `Rmd`-Dateinamens angegeben.
 
 ```
 21  # -- Standardeinstellungen definieren  -----------------------------------
@@ -79,8 +79,8 @@ Wenn die `makerender.R` Datei verwendet wird, sind in Zeile 21-67 ggf. ein paar 
 Sind alle Parameter korrekt gesetzt und ggf. die Dateien zur Personalisierung angepasst, werden die Folien über den `source`-Button oder den Befehl `source("makerender.R")` erzeugt.
 
 ## Verwendung der .bat oder .sh Datei
-Beim erstmaligen Verwenden der .bat-Datei oder ggf. nach einem Update von R:
-* Öffnen Sie die .bat Datei und passen Sie in Zeile 8 den Pfad und die R-Version so an, dass er auf Ihre lokal installierte R Installation verweist: 
+Beim erstmaligen Verwenden der `.bat`-Datei oder ggf. nach einem Update von R:
+* Öffnen Sie die .bat Datei und passen Sie in Zeile 8 den Pfad und die R Version so an, dass er auf Ihre lokal installierte R Installation verweist: 
 ```
 set RSCRIPTEXE="%ProgramFiles%\R\R-4.2.2\bin\x64\Rscript.exe"
 ``` 
@@ -89,7 +89,7 @@ Falls R nicht standardmäßig unter "C:\Program Files" installiert sein sollte, 
 Zur Verwendung der .bat Datei wird das Terminal benutzt: 
 * Falls das Terminal direkt in RStudio verwendet wird und dieses auf Git Bash eingestellt sein sollte (an der farbigen Pfaddarstellung zu erkennen), muss zunächst zur Eingabeaufforderung umgeschaltet werden. Hierzu kann man im Terminal `> cmd` eingeben und abschicken.
 * Ist der Pfad zur R-Installation korrekt gesetzt, kann man sich im Terminal mit dem Befehl `> makerender --help` die Parameter anzeigen lassen, mit denen verschiedene Optionen für die Erstellung der Unterlagen angegeben werden können. Dies ist zugleich ein guter Test, ob Pfad und Versionsnummer korrekt gesetzt sind und die Installation von R gefunden wird. Andernfalls erhält man statt der Anzeige der Hilfe eine Fehlermeldung.
-* Mit dem Befehl `> makerender.bat WissMethoden-QuantitativeDatenanalyse` wird zunächst mit den bereits vorhandenen Voreinstellungen das Skript zur Vorlesung in allen drei Fassungen (Dozierenden-, Studierenden und Lösungsskript) erstellt. Der Name der Vorlesung entspricht dem Namen der zugehörigen Rmd-Datei.
+* Mit dem Befehl `> makerender.bat WissMethoden-QuantitativeDatenanalyse` wird zunächst mit den bereits vorhandenen Voreinstellungen das Skript zur Vorlesung in allen drei Fassungen (Dozierenden-, Studierenden und Lösungsskript) erstellt. Der Name der Vorlesung entspricht dem Namen der zugehörigen `Rmd` Datei.
 
 Folgende Parameter aus der `> makerender --help` Ausgabe können für die Ausführung mit angegeben werden:
 
@@ -143,13 +143,13 @@ Dann noch in der `makerender.R` Datei in Zeile 34 `showVorlesungsplan` auf `TRUE
 
 **Dann:**
 ```
-> makerender.bat -s "SoSe 2023" -o "Essen" WissMethoden-QuantitativeDatenanalyse
+> makerender.bat -o "Essen" -s "SoSe 2023" -l "Mein Titel. Mein Name" WissMethoden-QuantitativeDatenanalyse
 ```
 
 oder analog:
 
 ```
-> makerender.bat --semester="SoSe 2023" -studienort="Essen" WissMethoden-QuantitativeDatenanalyse
+> makerender.bat --studienort="Essen" --semester="SoSe 2023" --lecturer="Mein Titel. Mein Name" WissMethoden-QuantitativeDatenanalyse
 ```
 
 ***
